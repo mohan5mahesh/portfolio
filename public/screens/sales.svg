@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Arial, Helvetica, sans-serif">
+  <rect width="960" height="600" fill="#f4f5f7"/>
+  <rect width="960" height="56" fill="#fff"/><rect y="56" width="960" height="1" fill="#e2e4e8"/>
+  <rect x="24" y="16" width="24" height="24" rx="6" fill="#0a5cff"/>
+  <text x="60" y="34" font-size="17" font-weight="700" fill="#111">Sales Team Dashboard</text>
+  <text x="936" y="34" font-size="14" fill="#555a62" text-anchor="end">November 2026</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="24" y="76" width="216" height="104" rx="12" fill="#fff" stroke="#e2e4e8"/><text x="44" y="106" font-size="13" fill="#555a62">Revenue this month</text><text x="44" y="146" font-size="30" font-weight="700" fill="#111">₹8.4L</text><text x="150" y="146" font-size="13" fill="#00804a">of ₹12L</text>
+    <rect x="256" y="76" width="216" height="104" rx="12" fill="#fff" stroke="#e2e4e8"/><text x="276" y="106" font-size="13" fill="#555a62">New lead customers</text><text x="276" y="146" font-size="30" font-weight="700" fill="#111">38</text><text x="330" y="146" font-size="13" fill="#555a62">of 50</text>
+    <rect x="488" y="76" width="216" height="104" rx="12" fill="#fff" stroke="#e2e4e8"/><text x="508" y="106" font-size="13" fill="#555a62">Follow-ups due today</text><text x="508" y="146" font-size="30" font-weight="700" fill="#111">14</text>
+    <rect x="720" y="76" width="216" height="104" rx="12" fill="#fff" stroke="#e2e4e8"/><text x="740" y="106" font-size="13" fill="#555a62">Stock expiring soon</text><text x="740" y="146" font-size="30" font-weight="700" fill="#e6261f">6</text><text x="770" y="146" font-size="13" fill="#555a62">items</text>
+  </g>
+
+  <rect x="24" y="196" width="560" height="380" rx="12" fill="#fff" stroke="#e2e4e8"/>
+  <text x="48" y="230" font-size="16" font-weight="700" fill="#111">Target vs achieved, by salesperson</text>
+  <g font-size="14" fill="#111"><text x="48" y="282">Priya</text><text x="48" y="342">Arun</text><text x="48" y="402">Kavya</text><text x="48" y="462">Rahul</text><text x="48" y="522">Meena</text></g>
+  <g fill="#eef0f2"><rect x="140" y="268" width="340" height="18" rx="9"/><rect x="140" y="328" width="340" height="18" rx="9"/><rect x="140" y="388" width="340" height="18" rx="9"/><rect x="140" y="448" width="340" height="18" rx="9"/><rect x="140" y="508" width="340" height="18" rx="9"/></g>
+  <g fill="#0a5cff"><rect x="140" y="268" width="306" height="18" rx="9"/><rect x="140" y="328" width="238" height="18" rx="9"/><rect x="140" y="388" width="204" height="18" rx="9"/><rect x="140" y="448" width="153" height="18" rx="9"/></g>
+  <rect x="140" y="508" width="340" height="18" rx="9" fill="#00a05a"/>
+  <g font-size="14" font-weight="700" fill="#111"><text x="560" y="282" text-anchor="end">90%</text><text x="560" y="342" text-anchor="end">70%</text><text x="560" y="402" text-anchor="end">60%</text><text x="560" y="462" text-anchor="end">45%</text><text x="560" y="522" text-anchor="end">100%</text></g>
+
+  <rect x="600" y="196" width="336" height="380" rx="12" fill="#fff" stroke="#e2e4e8"/>
+  <text x="624" y="230" font-size="16" font-weight="700" fill="#111">Customers to call today</text>
+  <g font-size="14" fill="#111"><text x="624" y="276">Sri Ganesh Stores</text><text x="624" y="336">Green Leaf Pharmacy</text><text x="624" y="396">Nature Mart</text><text x="624" y="456">Coimbatore Organics</text></g>
+  <g font-size="12" fill="#555a62"><text x="624" y="296">Usually orders every 15 days · due today</text><text x="624" y="356">Usually orders monthly · due today</text><text x="624" y="416">Usually orders every 30 days · 2 days late</text><text x="624" y="476">New lead from website form</text></g>
+  <g fill="#e2e4e8"><rect x="624" y="312" width="288" height="1"/><rect x="624" y="372" width="288" height="1"/><rect x="624" y="432" width="288" height="1"/></g>
+  <rect x="624" y="500" width="120" height="32" rx="16" fill="#111"/><text x="684" y="521" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Start calling</text>
+  <text x="624" y="560" font-size="12" fill="#555a62">Sample screen with example data</text>
+</svg>

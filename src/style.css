@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* Colours follow the visitor's light or dark setting (and a data-theme attribute if one is set). */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0e1116);
+  --ink: light-dark(#111111, #f1f2f4);
+  --soft: light-dark(#555a62, #a9aeb7);
+  --line: light-dark(#e2e4e8, #262b33);
+  --panel: light-dark(#f4f5f7, #161b22);
+  --card: light-dark(#ffffff, #1b2129);
+  --blue: light-dark(#0a5cff, #4d8bff);
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+
+@theme {
+  --font-sans: Figtree, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-card: var(--card);
+  --color-metro-red: #e6261f;
+  --color-metro-blue: var(--blue);
+  --color-metro-amber: #ffb400;
+  --color-metro-green: #00a05a;
+  --color-night: #111111;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { @apply bg-bg text-ink font-sans text-[17px] leading-relaxed overflow-x-clip; }
+  *, ::before, ::after { min-width: 0; }
+  h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; line-height: 1.08; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .band { @apply py-12 md:py-20 px-4 sm:px-[5vw]; }
+  .wrap { @apply max-w-[1180px] mx-auto; }
+  .section-title { @apply text-[30px] md:text-[42px] font-extrabold; }
+  .section-intro { @apply text-soft text-lg max-w-[60ch] mt-2.5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 min-h-[46px] px-5 rounded-full font-bold text-[15px] no-underline border-2 border-ink bg-ink text-bg cursor-pointer whitespace-nowrap hover:opacity-85; }
+  .btn-ghost { @apply bg-transparent text-ink; }
+  .chip { @apply text-sm font-semibold bg-panel rounded-full px-3 py-1 whitespace-nowrap; }
+  .box { @apply bg-card border border-line rounded-[18px]; }
+}
+
+/* ---------- Animations ---------- */
+/* Sections slide in as they scroll into view (added by v-reveal) */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
+.reveal.is-shown { opacity: 1; transform: none; }
+
+/* Top section fades up on page load, one item after another */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+
+/* Soft pulse on the "open to roles" dot */
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-metro-green) 45%, transparent); } 50% { box-shadow: 0 0 0 7px transparent; } }
+.pulse { animation: pulse 2.2s ease-in-out infinite; }
+
+/* Metro lines draw themselves in */
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.draw { stroke-dasharray: 1; animation: draw 1.4s cubic-bezier(.45,0,.2,1) both; }
+/* wait until the map scrolls into view */
+.reveal .draw { animation-play-state: paused; }
+.reveal.is-shown .draw { animation-play-state: running; }
+.reveal .train { opacity: 0; transition: opacity .4s ease 1.6s; }
+.reveal.is-shown .train { opacity: 1; }
+
+/* Cards lift a little on hover */
+.lift { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+@media (hover: hover) { .lift:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(0,0,0,.35); } }
+
+/* Cards that both slide in and lift keep both effects */
+.reveal.lift { transition: opacity .6s ease, transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease, border-color .25s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .rise, .pulse, .draw { animation: none; }
+  .draw { stroke-dasharray: none; }
+  .lift, .lift:hover { transition: none; transform: none; }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Arial, Helvetica, sans-serif">
+  <rect width="960" height="600" fill="#f4f5f7"/>
+  <rect width="960" height="56" fill="#ffffff"/><rect y="56" width="960" height="1" fill="#e2e4e8"/>
+  <rect x="24" y="16" width="24" height="24" rx="6" fill="#e6261f"/>
+  <text x="60" y="34" font-size="17" font-weight="700" fill="#111">Production</text>
+  <text x="170" y="34" font-size="14" fill="#555a62">Work Orders  /  WO-1042</text>
+  <rect x="808" y="14" width="128" height="30" rx="15" fill="#111"/><text x="872" y="34" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Complete order</text>
+
+  <rect x="24" y="76" width="912" height="104" rx="12" fill="#fff" stroke="#e2e4e8"/>
+  <text x="48" y="108" font-size="13" fill="#555a62">Product</text><text x="48" y="132" font-size="18" font-weight="700" fill="#111">Herbal Hair Oil 200 ml</text>
+  <text x="330" y="108" font-size="13" fill="#555a62">Quantity to make</text><text x="330" y="132" font-size="18" font-weight="700" fill="#111">500 bottles</text>
+  <text x="530" y="108" font-size="13" fill="#555a62">New batch number</text><text x="530" y="132" font-size="18" font-weight="700" fill="#111">HHO-2611-042</text>
+  <text x="750" y="108" font-size="13" fill="#555a62">Expiry date</text><text x="750" y="132" font-size="18" font-weight="700" fill="#111">24 Nov 2028</text>
+  <rect x="48" y="146" width="182" height="24" rx="12" fill="#e3f4ea"/><text x="139" y="163" font-size="12" font-weight="700" fill="#00804a" text-anchor="middle">Stock updated automatically</text>
+
+  <rect x="24" y="196" width="600" height="380" rx="12" fill="#fff" stroke="#e2e4e8"/>
+  <text x="48" y="230" font-size="16" font-weight="700" fill="#111">Raw materials used (oldest batch first)</text>
+  <g font-size="13" fill="#555a62"><text x="48" y="266">Material</text><text x="250" y="266">Batch</text><text x="390" y="266">Used</text><text x="490" y="266">Left in batch</text></g>
+  <rect x="48" y="276" width="552" height="1" fill="#e2e4e8"/>
+  <g font-size="14" fill="#111">
+    <text x="48" y="308">Coconut oil</text><text x="250" y="308">CO-0912</text><text x="390" y="308">62 L</text><text x="490" y="308">0 L</text>
+    <text x="48" y="348">Coconut oil</text><text x="250" y="348">CO-1003</text><text x="390" y="348">38 L</text><text x="490" y="348">112 L</text>
+    <text x="48" y="388">Hibiscus extract</text><text x="250" y="388">HB-0988</text><text x="390" y="388">4.5 kg</text><text x="490" y="388">20.5 kg</text>
+    <text x="48" y="428">Curry leaf extract</text><text x="250" y="428">CL-1011</text><text x="390" y="428">3 kg</text><text x="490" y="428">14 kg</text>
+    <text x="48" y="468">Amber bottle 200 ml</text><text x="250" y="468">BT-1102</text><text x="390" y="468">500</text><text x="490" y="468">2,300</text>
+  </g>
+  <g fill="#e2e4e8"><rect x="48" y="322" width="552" height="1"/><rect x="48" y="362" width="552" height="1"/><rect x="48" y="402" width="552" height="1"/><rect x="48" y="442" width="552" height="1"/></g>
+  <rect x="48" y="500" width="250" height="52" rx="10" fill="#fdeceb"/><text x="64" y="522" font-size="12" fill="#a51b16">Batch CO-0912 fully used</text><text x="64" y="541" font-size="12" fill="#a51b16">Next batch CO-1003 picked</text>
+
+  <rect x="644" y="196" width="292" height="380" rx="12" fill="#fff" stroke="#e2e4e8"/>
+  <text x="668" y="230" font-size="16" font-weight="700" fill="#111">Stock movement</text>
+  <g font-size="13" fill="#555a62"><text x="668" y="270">Raw materials</text><text x="668" y="350">Work in progress</text><text x="668" y="430">Finished goods</text></g>
+  <rect x="668" y="280" width="244" height="14" rx="7" fill="#eef0f2"/><rect x="668" y="280" width="90" height="14" rx="7" fill="#e6261f"/>
+  <rect x="668" y="360" width="244" height="14" rx="7" fill="#eef0f2"/><rect x="668" y="360" width="40" height="14" rx="7" fill="#ffb400"/>
+  <rect x="668" y="440" width="244" height="14" rx="7" fill="#eef0f2"/><rect x="668" y="440" width="200" height="14" rx="7" fill="#00a05a"/>
+  <g font-size="13" font-weight="700" fill="#111"><text x="912" y="270" text-anchor="end">−108 units</text><text x="912" y="350" text-anchor="end">0 open</text><text x="912" y="430" text-anchor="end">+500 bottles</text></g>
+  <text x="668" y="520" font-size="12" fill="#555a62">Sample screen with example data</text>
+</svg>
